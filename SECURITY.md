@@ -12,15 +12,14 @@ We will acknowledge the report and work on a fix before any public disclosure.
 
 ## What to include
 
-- The version or commit you tested.
-- Whether the issue is in the web app, the desktop app, the database policies, an edge function, or the escrow contract.
-- The impact: data exposure, a broken access check, or a fund movement on a test network.
+- The version, release tag, or commit you tested.
+- Which package in this repository is affected (`@stoa/types`, `@stoa/ui`, `@stoa/fiat`, or `@stoa/porch-bridge`), and any consuming Stoa application if relevant.
+- The impact: data exposure, signature or validation bypass, XSS or injection risk, or unsafe handling on a test network.
 
 ## Out of scope
 
-- Mainnet deployment. Stoa refuses mainnet chain ids and live Stripe keys. Do not send a mainnet key.
-- Missing rate limits or scanners against a local Supabase stack you started yourself.
-- Findings that require a stolen service role key. Treat that key as compromised and rotate it.
+- Mainnet deployment. `@stoa/fiat` refuses mainnet chain ids and live Stripe keys. Do not send a mainnet key.
+- Issues that live only in another Stoa repository (`stoa-web`, `stoa-desktop`, `stoa-supabase`, or `stoa-contracts`). Report those through that repository's private security advisory page.
 
 ## Dependency exceptions
 
