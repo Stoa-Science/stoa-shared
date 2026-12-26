@@ -111,6 +111,20 @@ export interface ProjectDraftInput {
 	language_code?: string;
 }
 
+/** A clearly labeled translation of a project's plain-language summary. */
+export interface ProjectSummaryTranslation {
+	id: string;
+	project_id: string;
+	target_language: string;
+	source_language: string;
+	source_sha256: string;
+	translated_summary: string;
+	is_machine_translated: boolean;
+	provider_label: string | null;
+	created_at: string;
+	updated_at: string;
+}
+
 /** A published manuscript, dataset, or supplement file linked to an immutable blob. */
 export interface PublishedArtifact {
 	id: string;
