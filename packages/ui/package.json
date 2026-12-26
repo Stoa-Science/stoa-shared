@@ -15,9 +15,6 @@
 	"peerDependencies": {
 		"svelte": "^5.0.0"
 	},
-	"dependencies": {
-		"@stoa/types": "workspace:*"
-	},
 	"devDependencies": {
 		"svelte": "^5.57.2",
 		"svelte-check": "^4.6.0",

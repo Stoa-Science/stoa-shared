@@ -1,5 +1,5 @@
 // packages/ui/src/lib/auth.svelte.ts
-import { PROFILE_SELECT_COLUMNS, type Profile } from "@stoa/types";
+import { PROFILE_SELECT_COLUMNS, type Profile } from "./types.ts";
 
 /** OAuth providers on the sign-in screen. ORCID is the only researcher promotion path. */
 export type StoaOAuthProvider = "custom:orcid" | "github" | "google" | "azure";

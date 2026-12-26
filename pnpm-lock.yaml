@@ -232,10 +232,6 @@ importers:
         version: 6.0.3
 
   packages/ui:
-    dependencies:
-      '@stoa/types':
-        specifier: workspace:*
-        version: link:../types
     devDependencies:
       svelte:
         specifier: ^5.57.2

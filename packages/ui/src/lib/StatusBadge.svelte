@@ -1,6 +1,6 @@
 <!-- packages/ui/src/lib/StatusBadge.svelte -->
 <script lang="ts">
-	import type { ProjectStatus } from '@stoa/types';
+	import type { ProjectStatus } from './types.ts';
 
 	interface Props {
 		status: ProjectStatus;
