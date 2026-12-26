@@ -8,6 +8,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
 env:
   DO_NOT_TRACK: '1'
   TURBO_TELEMETRY_DISABLED: '1'
@@ -25,12 +29,9 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @stoa/types check
-      - run: pnpm --filter @stoa/ui check
-      - run: pnpm --filter @stoa/fiat check
-      - run: pnpm --filter @stoa/porch-bridge check
-      - run: pnpm exec eslint packages --max-warnings 0
-      - run: pnpm --filter @stoa/porch-bridge test
+      - run: pnpm check
+      - run: pnpm lint
+      - run: pnpm test
 
   audit:
     runs-on: ubuntu-latest

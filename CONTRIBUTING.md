@@ -14,17 +14,17 @@ Fixes, tests, documentation, and features that help researchers publish, review,
 pnpm install
 ```
 
-Leave secrets empty in git. Copy real values into untracked env files only.
+This repository does not require `.env` files to run checks or unit tests. Never commit `.env` files or real secrets.
 
 ## Checks
 
 ```sh
 pnpm check
 pnpm lint
-pnpm --filter @stoa/porch-bridge test
+pnpm test
 ```
 
-Escrow tests stay on a local chain or Base Sepolia. Do not deploy to mainnet, and do not put a mainnet key in the repo.
+Fiat and paymaster helpers stay in test mode and on Base Sepolia. Do not deploy to mainnet, and do not put a mainnet key, live Stripe key, or real secret in the repo.
 
 ## Commits
 

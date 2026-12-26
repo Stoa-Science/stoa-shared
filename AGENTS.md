@@ -13,7 +13,7 @@ This repository holds the shared Stoa TypeScript packages: `packages/types`, `pa
 - **`packages/porch-bridge`:** signing, OSF, and activity mail helpers.
 
 ## Mandatory Context Routing
-Read the relevant specification in `docs/` BEFORE designing or modifying code in that domain:
+Read the relevant specification in `Stoa-Science/stoa-web` BEFORE designing or modifying code in that domain:
 1. UI copy, researcher workflows, Open Foundations, or OSF imports -> `docs/01-product-and-lifecycle.md` in Stoa-Science/stoa-web
 2. Workspace structure, Rust `gix` VCS, Git LFS server/client, or Tauri editor -> `docs/02-architecture-and-vcs.md` in Stoa-Science/stoa-web
 3. SQL migrations, RLS policies, Edge Functions, or ORCID OAuth -> `docs/03-database-and-auth.md` in Stoa-Science/stoa-web
