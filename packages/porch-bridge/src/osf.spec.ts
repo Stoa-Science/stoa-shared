@@ -283,4 +283,21 @@ describe('heartbeatEmail', () => {
 		expect(mail.text).toContain('choice=paused');
 		expect(mail.text).not.toContain('commit');
 	});
+
+	it('strips CR/LF header injection characters and falls back on blank titles', () => {
+		const injected = heartbeatEmail({
+			projectTitle: 'Study\r\nBcc: evil@example.org',
+			activeUrl: 'https://stoa.science/heartbeat/confirm?choice=active',
+			pausedUrl: 'https://stoa.science/heartbeat/confirm?choice=paused'
+		});
+		expect(injected.subject).not.toMatch(/[\r\n]/);
+		expect(injected.subject).toBe('Is "Study  Bcc: evil@example.org" still active?');
+
+		const blank = heartbeatEmail({
+			projectTitle: '   \r\n  ',
+			activeUrl: 'https://stoa.science/heartbeat/confirm?choice=active',
+			pausedUrl: 'https://stoa.science/heartbeat/confirm?choice=paused'
+		});
+		expect(blank.subject).toBe('Is "your project" still active?');
+	});
 });

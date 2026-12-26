@@ -19,7 +19,7 @@ Other Stoa repositories depend on these packages through git dependencies pinned
 pnpm install
 pnpm check
 pnpm lint
-pnpm --filter @stoa/porch-bridge test
+pnpm test
 ```
 
 ## Security
