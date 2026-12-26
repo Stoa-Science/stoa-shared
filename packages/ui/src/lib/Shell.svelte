@@ -21,6 +21,7 @@
 		termsHref: string;
 		termsLabel: string;
 		signedIn: boolean;
+		headerExtra?: Snippet;
 		footerExtra?: Snippet;
 		children: Snippet;
 	}
@@ -36,6 +37,7 @@
 		termsHref,
 		termsLabel,
 		signedIn,
+		headerExtra,
 		footerExtra,
 		children
 	}: Props = $props();
@@ -73,6 +75,7 @@
 						{item.label}
 					</a>
 				{/each}
+				{@render headerExtra?.()}
 			</nav>
 		</div>
 	</header>

@@ -3,7 +3,7 @@
 ## Project Identity
 Stoa (`stoa.science`) is an open-access scientific publishing, open peer-review, and programmable micro-grant platform ("The Open Porch for Public Science"). Target release license: **GNU AGPLv3 or any later version** (`AGPL-3.0-or-later`).
 
-This repository holds the shared Stoa TypeScript packages: `packages/types`, `packages/ui`, `packages/fiat`, and `packages/porch-bridge`, in a pnpm workspace with Turborepo. The web app, desktop app, and Supabase Edge Functions consume these packages from the `v0.1.0` git tag.
+This repository holds the shared Stoa TypeScript packages: `packages/types`, `packages/ui`, `packages/fiat`, and `packages/porch-bridge`, in a pnpm workspace with Turborepo. The web and desktop apps consume these packages from a pinned git tag (for example `v0.1.2`), and Supabase Edge Functions keep vendored copies from the matching tag.
 
 ## Locked Tech Stack
 - **Workspace:** pnpm workspaces + Turborepo (`packages/*`).

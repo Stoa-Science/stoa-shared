@@ -11,7 +11,7 @@ License: GNU AGPLv3 or later. See `LICENSE`.
 - `packages/fiat`: split math, onramp, paymaster client, and Stripe webhook helpers
 - `packages/porch-bridge`: signing, OSF, and activity mail helpers
 
-Other Stoa repositories depend on these packages through git dependencies pinned to the `v0.1.0` tag, for example `github:Stoa-Science/stoa-shared#v0.1.0&path:/packages/types`.
+Other Stoa repositories depend on these packages through git dependencies pinned to a release tag, for example `github:Stoa-Science/stoa-shared#v0.1.2&path:/packages/types`.
 
 ## Checks
 
